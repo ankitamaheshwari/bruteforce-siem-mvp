@@ -1,0 +1,16 @@
+{
+  "event_id": "evt-demo-0001",
+  "incident_id": "incident-demo-0001",
+  "event_type": "authentication_anomaly",
+  "source": "microsoft-sentinel",
+  "timestamp": "2026-12-01T10:30:00Z",
+  "severity": "High",
+  "payload": {
+    "alert_name": "Multiple failed sign-ins - possible brute force",
+    "source_ip": "203.0.113.25",
+    "target_accounts": ["user1@example.com"],
+    "failed_attempts": 85,
+    "successful_attempts": 1,
+    "time_window_minutes": 10
+  }
+}
